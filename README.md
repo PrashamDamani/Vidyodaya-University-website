@@ -1,6 +1,7 @@
 # Vidyodaya University — Website
 
 A complete, static, 22-page university website. No build step, no server required.
+
 Live Demo Link: https://prashamdamani.github.io/Vidyodaya-University-website/ 
 
 ## How to view it
