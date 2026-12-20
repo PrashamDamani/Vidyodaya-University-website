@@ -1,6 +1,7 @@
 # Vidyodaya University — Website
 
 A complete, static, 22-page university website. No build step, no server required.
+Live Demo Link: https://prashamdamani.github.io/Vidyodaya-University-website/ 
 
 ## How to view it
 Open `index.html` in any browser — double-click it, or drag it into a browser
@@ -19,7 +20,7 @@ also works perfectly if you upload the whole folder as-is to any static host
   pagination, chatbot, scroll reveals, counters).
 - `assets/img/` — every photo and graphic the site uses.
 
-## Features that actually work (not just decoration)
+## Features (not just decoration)
 - Responsive nav with dropdown menus (desktop hover/click + mobile slide-out)
 - Hero image carousel + testimonial slider
 - Filterable, lightboxed photo gallery
@@ -41,3 +42,5 @@ also works perfectly if you upload the whole folder as-is to any static host
 - All branding (name "Vidyodaya University", logo, colours) is original to
   this build, so there's nothing to swap out for trademark reasons before you
   publish it.
+
+Made with ❤ by Prasham Damani
